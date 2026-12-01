@@ -30,19 +30,19 @@ Foram avaliadas as seguintes arquiteturas:
 
 | Modelo | Acurácia | Precisão | Recall | F1-score |
 | :--- | :---: | :---: | :---: | :---: |
-| **Random Forest** | 96,67% | 96,69% | 96,67% | 96,67% |
-| **SVM** | 97,78% | 97,78% | 97,78% | 97,78% |
-| **XGBoost** | 96,67% | 96,69% | 96,67% | 96,67% |
+| **Random Forest** | 94,17% | 94,48% | 94,17% | 94,16% |
+| **SVM** | 95,00% | 95,05% | 95,00% | 95,00%|
+| **XGBoost** | 93,33% | 93,33% | 93,33% | 93,33% |
 
 ### Modelos de Deep Learning
 
 | Modelo | Acurácia | Precisão | Recall | F1-score |
 | :--- | :---: | :---: | :---: | :---: |
-| **InceptionV3** | 95,56% | 95,56% | 95,56% | 95,56% |
-| **DenseNet121** | 96,67% | 96,69% | 96,67% | 96,67% |
-| **MobileNetV2** | 98,89% | 98,91% | 98,89% | 98,89% |
-| **ResNet50** | 96,67% | 96,69% | 96,67% | 96,67% |
-| **EfficientNetB0** | 95,56% | 95,56% | 95,56% | 95,56% |
+| **InceptionV3** | 99,17% | 99,18% | 99,17% | 99,17% |
+| **DenseNet121** | 96,67% | 96,88% | 96,67% | 96,66% |
+| **MobileNetV2** | 98,33% | 98,33% | 98,33% | 98,33% |
+| **ResNet50** | 98,33% | 98,33% | 98,33% | 98,33% |
+| **EfficientNetB0** | 99,17% | 99,18% | 99,17% | 99,17% |
 
 
 ## 📌 Observação
@@ -51,4 +51,4 @@ As métricas apresentadas nos arquivos correspondem aos experimentos realizados 
 
 Para reprodução completa dos resultados, consulte o notebook:
 
-`notebooks/01_pipeline_classificacao_dormentes.ipynb`
+`notebooks/03_pipeline_classificacao_dormentes.ipynb`
