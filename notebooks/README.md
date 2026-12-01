@@ -10,7 +10,7 @@ O notebook principal implementa o pipeline completo de pré-processamento, aumen
 
 | Arquivo | Descrição |
 |---|---|
-| `01_pipeline_classificacao_dormentes.ipynb` | Pipeline completo do experimento, incluindo pré-processamento das imagens, data augmentation, treinamento das CNNs, treinamento dos modelos clássicos e geração dos resultados comparativos. |
+| `03_pipeline_classificacao_dormentes.ipynb` | Pipeline completo do experimento, incluindo pré-processamento das imagens, data augmentation, treinamento das CNNs, treinamento dos modelos clássicos e geração dos resultados comparativos. |
 
 ## Estrutura geral do notebook
 
