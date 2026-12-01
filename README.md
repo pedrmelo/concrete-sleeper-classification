@@ -49,7 +49,7 @@ A forma **mais simples e rápida** de executar este projeto é usando **Google C
 1. Acesse o notebook no GitHub
 2. Clique no badge abaixo para abrir no Colab:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pedrmelo/concrete-sleeper-classification/blob/main/notebooks/01_pipeline_classificacao_dormentes.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/17BzmQInm4uH2VX6NCoNucCGcVQEqLzOk)
 
 **Opção B: Abrir Manualmente**
 
